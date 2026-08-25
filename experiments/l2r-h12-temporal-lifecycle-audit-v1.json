@@ -1,0 +1,125 @@
+{
+  "schema": "th06-rl-l2r-h12-temporal-lifecycle-prereg-v1",
+  "experiment_id": "l2r-h12-temporal-lifecycle-audit-v1",
+  "rationale": "Establish exact descriptive corpus evidence for the independent h12 temporal projection before introducing any estimator. Reconstruct the frozen intention target and report factual lifecycle timing and co-occurrence without treating post-treatment facts as actor inputs, rewards, action values, or mutually exclusive competing risks.",
+  "data": {
+    "source_experiment_id": "l2m-stage4-intention-hazard-v1",
+    "pilot_experiment_id": "l2l-stage4-action-exposure-v1",
+    "prior_diagnosis_id": "l2n-intention-boundary-diagnosis-v1",
+    "latest_development_checkpoint_id": "l2q-history-object-centered-hazard-v2",
+    "reuse_without_mutation": true,
+    "reuses_previously_evaluated_development": true,
+    "independent_confirmation": false,
+    "split_unit": "complete-physical-episode",
+    "train_episode_count": 12,
+    "development_episode_count": 6,
+    "train_inventory_field": "train_inventory",
+    "development_inventory_field": "validation_inventory"
+  },
+  "audit": {
+    "exposure_roots": 12,
+    "dataset_workers": 4,
+    "frozen_target_schema": "th06-rl-h12-action-intention-dataset-v1",
+    "temporal_target_schema": "th06-rl-h12-intention-temporal-target-v1",
+    "output_schema": "th06-rl-h12-temporal-lifecycle-audit-v1",
+    "reconstruction_fields": [
+      "status",
+      "label",
+      "hit_offset",
+      "any_override",
+      "control_dead_end_before_outcome"
+    ],
+    "event_pattern_order": [
+      "action_end",
+      "override",
+      "control_dead_end",
+      "hit",
+      "observation_gap",
+      "next_assignment",
+      "episode_truncation"
+    ],
+    "eligibility_views": {
+      "frozen_eligible": "frozen-label-is-not-null",
+      "transition_learning_eligible": "recorded-transition-learning-eligible",
+      "at_risk": "temporal-projection-at-risk"
+    },
+    "retention_length": "leading-offset-count-with-cumulative-physical-retention-true",
+    "hit_path_timing": "strict-before-and-same-offset-reported-separately",
+    "tables": [
+      "reconstruction",
+      "per_offset",
+      "event_patterns",
+      "retention_length_distribution",
+      "retention_length_by_episode_action",
+      "by_episode",
+      "by_action",
+      "by_lifecycle_path",
+      "inconsistencies"
+    ]
+  },
+  "decision": {
+    "pass": "descriptive-lifecycle-audit-complete-no-promotion",
+    "fail": "stop-lifecycle-audit-inconsistency",
+    "pass_requires": [
+      "all-source-sha256-bindings-exact",
+      "exact-12-train-6-development-episode-identities",
+      "complete-episode-splits-disjoint",
+      "all-frozen-target-fields-reconstructed",
+      "zero-unsupported-schema-conditions",
+      "all-count-conservation-checks-pass"
+    ],
+    "lifecycle_counts_are_thresholds": false
+  },
+  "gate": {
+    "descriptive_only": true,
+    "new_estimator_admitted": false,
+    "fresh_confirmation": false,
+    "online_wine_admitted": false,
+    "new_collection_admitted": false,
+    "actor_feature_change_admitted": false,
+    "reward_change_admitted": false,
+    "value_learning_admitted": false
+  },
+  "paths": {
+    "artifact_root": "artifacts/l2r-h12-temporal-lifecycle-audit-v1",
+    "experiment_plan": "artifacts/l2r-h12-temporal-lifecycle-audit-v1/experiment-plan.json",
+    "experiment_result": "artifacts/l2r-h12-temporal-lifecycle-audit-v1/experiment-result.json",
+    "work_log_root": "work_log",
+    "source_l2l_preregistration": "experiments/l2l-stage4-action-exposure-v1.json",
+    "source_l2l_result": "artifacts/l2l-stage4-action-exposure-v1/experiment-result.json",
+    "source_l2l_collection_ledger": "artifacts/l2l-stage4-action-exposure-v1/collection-ledger.json",
+    "source_l2m_preregistration": "experiments/l2m-stage4-intention-hazard-v1.json",
+    "source_l2m_result": "artifacts/l2m-stage4-intention-hazard-v1/experiment-result.json",
+    "source_l2m_collection_ledger": "artifacts/l2m-stage4-intention-hazard-v1/collection-ledger.json",
+    "source_l2n_preregistration": "experiments/l2n-intention-boundary-diagnosis-v1.json",
+    "source_l2n_result": "artifacts/l2n-intention-boundary-diagnosis-v1/experiment-result.json",
+    "source_l2q_preregistration": "experiments/l2q-history-object-centered-hazard-v2.json",
+    "source_l2q_result": "artifacts/l2q-history-object-centered-hazard-v2/experiment-result.json",
+    "corpus_module": "src/th06_rl/corpus.py",
+    "episode_dataset_module": "src/th06_rl/episode_dataset.py",
+    "frozen_target_module": "src/th06_rl/action_intention_dataset.py",
+    "temporal_projection_module": "src/th06_rl/action_intention_temporal_targets.py",
+    "audit_module": "src/th06_rl/action_intention_lifecycle_audit.py",
+    "audit_runner": "scripts/audit_l2r_h12_temporal_lifecycle.py"
+  },
+  "sha256_bindings": {
+    "source_l2l_preregistration": "57d4be29d528d5bfb739844c8e5575fc7f735d8e2e200a67828a518eb280e546",
+    "source_l2l_result": "b58f1f249e0800832a1abf16f7b3e57749432584f61f2fdc7bda6df9fb793d78",
+    "source_l2l_collection_ledger": "7de4a3366f3dee253f2017396136076007e07425d58084374252ae79ab429051",
+    "source_l2m_preregistration": "d5dd32ba911476817a14bdc3709f80ee9dfbb5ee57cb20c3aac8b0740f087fc0",
+    "source_l2m_result": "2da49e9ea003e94f4d2c133eaf5e81d5e99748774da0d89525a3a352e2c0b910",
+    "source_l2m_collection_ledger": "ba0692e64c71d6577ba3af4a15e68ecaf7d8c6903abd777706a0a006b39f14af",
+    "source_l2n_preregistration": "aff3155839a05e8291bb847f9abdafc932bebc5d3a5a82133ffd58ff4afc98df",
+    "source_l2n_result": "54fec047707b649495f6a592b237eeef7720da01e857e7544c0057d9dc616737",
+    "source_l2q_preregistration": "e1edad0bb5640ef186f3090f528f3f89be5ccffe51b3cd59e54a424816097207",
+    "source_l2q_result": "9f02b9f2aac9518e9460b0d4fd731095722c75658815623992d27bfd764b280c",
+    "corpus_module": "68e723e2846189da8ca7a41312c566e48452f2f2b0a58c5f9e4a504928c51e5d",
+    "episode_dataset_module": "e65faed1e50d08f473fb894c75df206f71ff3e7543e6c3ba01518bfad027bbfe",
+    "frozen_target_module": "237c90ecc9c5861da62404c2ec7ba98c8349b9e98487e2b0d30e0aaf92d794c0",
+    "temporal_projection_module": "8261d9d7ffdd3b66b86f204137cd02c89fa5d7715e3784b45a6378e0d6ab9673",
+    "audit_module": "a5d5db179c30984670ed6e8411d76ac25311f2c278dda643fc045f37090c6dc1",
+    "audit_runner": "9f0d2a7060e810db094dd13ce2e5634b3b817de6abd3a6d0c51d2ddaf8a9b9c9"
+  },
+  "online_wine": false,
+  "fits_model": false
+}
