@@ -27,5 +27,6 @@ including exact object-, action-, history-, and centering-ablation controls.
 V1 halted before fitting when its zero-truncation guard rejected a 48-token
 cap; v2 changes only that cap to 72 after a label-free all-root count audit.
 It completed with object-representation gain but no episode-stable action gain.
-The next unstarted boundary is a factual temporal target/mediator factorization;
-online inference and value learning remain blocked.
+The independent factual h12 temporal projection is now implemented. L2r
+preregisters a read-only corpus lifecycle audit before any estimator, but no
+L2r result is recorded. Online inference and value learning remain blocked.

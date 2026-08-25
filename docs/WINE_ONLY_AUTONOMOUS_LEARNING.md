@@ -73,36 +73,25 @@ Therefore the current failure is not “objects contain no signal” and not an
 authorization for a larger generic network. It is a temporal credit/target
 boundary.
 
-## Next experiment contract — not yet preregistered
+## L2r lifecycle audit — preregistered, not run
 
-If research resumes, the next experiment should make one change: factor the
-factual h12 outcome into bounded discrete-time auxiliary hazards while keeping
-the deployable output marginal physical HIT risk.
+The additive h12 temporal projection records factual execution retention,
+action end, override, control dead end, HIT, at-risk state, and censoring at
+each offset while exactly reconstructing the frozen intention target. These
+post-assignment facts are targets or diagnostics only.
 
-Permitted factual training targets:
+L2r freezes a corpus-wide, read-only audit before any estimator. It binds the
+unchanged 12/6 complete-episode inventories and reports reconstruction,
+per-offset counts, exact event co-occurrences, retention lengths, HIT paths,
+and three separate eligibility views: frozen h12 acceptance, recorded
+transition eligibility, and temporal at-risk membership. The development
+episodes have already been inspected and cannot become confirmation.
 
-- chosen-intention action-end or first non-intended execution offset;
-- observed control-dead-end/override offset;
-- physical HIT at each fixed offset within the h12 window.
-
-Required controls:
-
-- an identical primary-HIT-only model;
-- an action-ablated state-danger model;
-- the current best bounded history/object representation or an explicitly
-  frozen smaller comparator;
-- complete-episode development directions and an exact assignment test.
-
-Realized future mediator values are labels only. They may not be provided to
-the actor at inference, used as reward shaping, or used to widen the shield.
-Only the factual chosen action receives outcome labels. The experiment must
-predeclare whether auxiliary heads improve the marginal chosen-action HIT
-probability and episode-stable action increment; auxiliary accuracy alone is
-not a pass.
-
-A pass freezes one complete model for new complete-episode confirmation. A
-failure returns to causal target design. Neither outcome directly admits IQL,
-Wine, or new collection.
+No L2r result is recorded at this checkpoint. A completed exact audit may
+inform a later, separately preregistered auxiliary-target estimator, but cannot
+by itself admit a model, IQL, Wine, new collection, or a direct causal action
+claim. Realized lifecycle remains forbidden as actor input, reward shaping, or
+shield authority.
 
 ## Later rungs
 

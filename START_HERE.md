@@ -50,6 +50,7 @@ generators or actor dependencies.
 | Randomized action exposure | Passed with uniform h12 intentions, exact assignment/override provenance, and full action support. | L2l/L2m |
 | Factual risk learnability | Passed for state danger: portable current observations, history, and observed objects contain predictive HIT signal. | L2m--L2q |
 | Episode-stable relative action value | Not established. L2q-v2 had zero joint passes; action gain reversed on action-retained rows. | L2q-v2 |
+| Temporal lifecycle evidence | The additive h12 projection is implemented; its corpus-wide descriptive audit is preregistered but has no result. | L2r preregistration |
 | Fresh confirmation / learned export / Wine canary | Not admitted. | L2q-v2 gate |
 | IQL or any value learner | Blocked before fit. | L3 admission gate |
 
@@ -79,23 +80,19 @@ open explanations. Lifecycle-mediated temporal credit is.
 
 ## Only admissible next research boundary
 
-No follow-up experiment is currently preregistered or running. If work resumes,
-the next preregistration should test one bounded factual temporal-target
-factorization on the existing immutable corpus before any new collection:
+L2r is preregistered as a read-only audit of the immutable h12 corpus. It must
+first reproduce every frozen target field and report per-offset lifecycle,
+co-occurrence, retention-length, HIT-path, eligibility, and censoring counts by
+complete episode and assigned action. The already inspected development split
+remains descriptive rather than fresh confirmation.
 
-- predict discrete-time factual action-end/control-dead-end hazards for the
-  chosen randomized intention;
-- predict physical HIT hazard by fixed factual offset;
-- retain marginal physical HIT probability as the deployable risk output;
-- use realized lifecycle and HIT offsets only as auxiliary labels, never actor
-  inputs, rewards, alternative-action outcomes, or online shield certificates;
-- keep complete-episode splits, the portable observation contract, and factual
-  chosen-action labels; do not invent successors for unexecuted actions;
-- predeclare the finite model family and require episode-stable incremental
-  action evidence before fresh collection, export, Wine, or value learning.
-
-This boundary may itself fail. A failure should select a new target/causal
-question, not trigger an automatic encoder or optimizer sweep.
+The independent temporal projection supplies factual labels only. L2r does not
+fit an estimator, change an actor feature or reward, construct an unexecuted
+successor, run Wine, or promote an action effect. Only a completed audit with
+exact reconstruction and no unsupported schema condition may inform a later,
+separately preregistered temporal-target estimator. That later experiment must
+still freeze its finite model family and episode-stable action-evidence gate;
+it is not admitted by the preregistration alone.
 
 ## Explicitly not active
 
